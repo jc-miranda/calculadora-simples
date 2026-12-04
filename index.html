@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Calculadora Simples</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="card">
+    <p class="tag">Projeto JS</p>
+    <h1>Calculadora Simples</h1>
+    <p class="sub">Digite dois números e escolha a operação.</p>
+
+    <div class="inputs">
+      <label>
+        Número 1
+        <input id="numero1" type="number" placeholder="Ex.: 10">
+      </label>
+      <label>
+        Número 2
+        <input id="numero2" type="number" placeholder="Ex.: 5">
+      </label>
+    </div>
+
+    <div class="operacoes">
+      <button type="button" onclick="calcular('+')">+</button>
+      <button type="button" onclick="calcular('-')">-</button>
+      <button type="button" onclick="calcular('*')">×</button>
+      <button type="button" onclick="calcular('/')">÷</button>
+    </div>
+
+    <div class="resultado-box">
+      <span>Resultado</span>
+      <strong id="resultado">0</strong>
+    </div>
+
+    <p id="mensagem" class="mensagem">Escolha uma operação.</p>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
